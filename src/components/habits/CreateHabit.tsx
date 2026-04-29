@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { addHabit } from "@/lib/habits";
-import { Habit } from "@/types/habit";
+import { Habit } from "../../types/habit";
 import { getSession } from "@/lib/storage";
 
 export default function CreateHabit({ onAdd }: any) {
